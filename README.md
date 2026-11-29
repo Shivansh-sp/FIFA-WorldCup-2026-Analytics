@@ -1,4 +1,4 @@
-[https://fifa-worldcup-2026-analytics.streamlit.app/Model_Performance](https://fifa-worldcup-2026-analytics.streamlit.app/)
+https://fifa-worldcup-2026-analytics.streamlit.app/
 # ⚽ FIFA World Cup 2026 Player Performance Analytics
 
 ## Overview
